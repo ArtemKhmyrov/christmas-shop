@@ -1,10 +1,10 @@
 
 .header {
-  background-color: red;
+  background: var(--static-white);
   padding: 1.2rem 0;
 
   &__wrap{
-    background: green;
+    background: var(--static-white);
     display: flex;
     justify-content: space-between;
   }
@@ -13,6 +13,9 @@
         display: flex;
         align-items: center;
         gap: .8rem;
+        border-radius: 1.2rem;
+        padding: .8rem 2rem;
+        height: 4rem;
 
     &-logo{
         width: 2.4rem;
@@ -37,6 +40,10 @@
   }
 
   &__item{
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     &-link{
         font-family: var(--font-family);
         font-weight: 600;
@@ -45,9 +52,26 @@
         letter-spacing: 0.05em;
         text-transform: uppercase;
         color: #181c29;
+        width: 100%;
+        height: 100%;
         padding: 1.2rem 2rem;
         border-radius: 1.2rem;
+        background: transparent;
+        transition: color .5s ease-in-out, background .5s ease-in-out;
     }    
   }
+}
 
+@media(hover:hover){
+  .header{
+    &__item{
+      &-link{
+        &:hover{
+          background: rgba(255, 70, 70, 0.1);
+          color: var(--primary);
+          transition: color .5s ease-in-out, background .5s ease-in-out;
+        }
+      }
+    }
+  }
 }

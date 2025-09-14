@@ -5,28 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Christmas-shop</title>
     <link rel="stylesheet" crossorigin href="./src/sass/style.sass">
+    <link rel="icon" type="image/x-icon" href="/img/icons/snowflake.svg">
 </head>
 <body>
     <header class="header" id="header">
         <div class="container">
             <div class="header__wrap">
-                <div class="header__site">
+                <a href="/" class="header__site">
                     <img class="header__site-logo" src="./public/img/icons/snowflake.svg" alt="logo">
                     <h1 class="header__site-name">The gifts</h1>
-                </div>
+                </a>
                 <nav class="header__nav">
                     <ul class="header__list">
                         <li class="header__item">
-                            <a href="" class="header__item-link">Gifts</a>
+                            <a href="#gifts" class="header__item-link">Gifts</a>
                         </li>
                         <li class="header__item">
-                            <a href="" class="header__item-link">About</a>
+                            <a href="#about" class="header__item-link">About</a>
                         </li>
                         <li class="header__item">
-                            <a href="" class="header__item-link">Best</a>
+                            <a href="#best" class="header__item-link">Best</a>
                         </li>
                         <li class="header__item">
-                            <a href="" class="header__item-link">Contacts</a>
+                            <a href="#contacts" class="header__item-link">Contacts</a>
                         </li>
                     </ul>
                 </nav>
@@ -34,7 +35,26 @@
         </div>
     </header>
     <main>
-        <section></section>
+        <section class="hero" id="hero">
+            <div class="hero__wrap">
+                <h2 class="title-h2 hero__title">Merry Christmas</h2>
+                <div class="title-description title-description_hero">Gift yourself the magic of new possibilities</div>
+                <a href="#" class="btn-1">Explore Magical Gifts</a>
+                <div class="title-h2 title-h2_sub">and Happy New Year</div>
+            </div>
+        </section>
+        <section class="about">
+            <div class="about__wrap">
+                <div class="about__list">
+                    <div class="about__info">
+                        <h2 class="title-h2 title-h2_about">About</h2>
+                        <div class="title-description title-description_about">Unleash your inner superhero!</div>
+                        <div class="about__text">This New Year marks the beginning of your journey to inner harmony and new strengths. We offer unique gifts that will help you improve your life.</div>
+                    </div>
+                    <div class="about__picture"><img src="/public/img/about/santa.png" alt="santa" srcset=""></div>
+                </div>
+            </div>
+        </section>
     </main>
 </body>
 </html>

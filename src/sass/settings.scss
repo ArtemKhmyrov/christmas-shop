@@ -27,7 +27,7 @@ body {
     line-height: 1.2;
     margin: 0;
     padding: 0;
-    color: #313131;
+    color: #181C29;
     background: #fff;
 }
 
@@ -37,8 +37,9 @@ body::-webkit-scrollbar {
 }
 
 body::-webkit-scrollbar-thumb {
-    background: linear-gradient(to bottom,#FBCE51,#1f1f1f);
+    background: #181C29;
     border-radius: 2rem;
+    cursor: grab;
 }
 
 input,

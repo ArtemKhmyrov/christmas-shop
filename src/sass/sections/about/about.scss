@@ -1,0 +1,53 @@
+.about{
+    background-image: url('/img/backgrounds/bg-about.png');
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size:contain;
+    height: 64.8rem;
+    background-color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    &__wrap{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 6rem 0;
+    }
+
+    &__picture{
+        width: 63.8rem;
+        height: 52.8rem;
+        border-radius: 0 2rem 2rem 0;
+
+        img{
+            border-radius: 0 2rem 2rem 0;
+        }
+    }
+
+
+    &__list{
+        display: flex;
+        width: 127.6rem;
+        background: var(--static-white);
+        max-width: 127.6rem;
+        justify-content: space-between;
+        border-radius: 2rem;
+    }
+
+    &__info{
+        width: 100%;
+        max-width: 63.8rem;
+        padding: 10rem 15.2rem 10rem 6rem;
+    }
+
+    &__text{
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 1.6rem;
+        line-height: 148%;
+        color: var(--dark);
+    }
+}
