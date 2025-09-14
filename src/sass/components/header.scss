@@ -1,0 +1,53 @@
+
+.header {
+  background-color: red;
+  padding: 1.2rem 0;
+
+  &__wrap{
+    background: green;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__site{
+        display: flex;
+        align-items: center;
+        gap: .8rem;
+
+    &-logo{
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+    &-name{
+        font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 1.2rem;
+        line-height: 130%;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--dark);
+    }
+  }
+
+  &__list{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: .8rem;
+  }
+
+  &__item{
+    &-link{
+        font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 1.2rem;
+        line-height: 130%;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: #181c29;
+        padding: 1.2rem 2rem;
+        border-radius: 1.2rem;
+    }    
+  }
+
+}
